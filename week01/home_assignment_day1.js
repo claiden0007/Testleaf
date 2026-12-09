@@ -34,11 +34,9 @@ console.log('Value is ', mark, 'and type is ', typeof mark);
 
 //3
 //BigInt
-let x = 10;
-let y = 20;
-console.log(x + y);
+let x = 234565786868n;
+console.log("Value is ", x, "and type is ", typeof x);
 
 //Symbol
-var students = 20;
-var attendence = 19;
-console.log(students === attendence);
+const id = Symbol('id');
+console.log('Value is ', id.toString(), 'and type is ', typeof id);
