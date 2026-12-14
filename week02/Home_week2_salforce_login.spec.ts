@@ -16,7 +16,7 @@ test ("Test saleforce login page", async({page})=>{
   await page.getByRole("textbox", {name: "Password"}).fill("Testleaf@1005");
   await page.getByRole("button", {name: "Log In"}).click();
   
-  await expect(page).toHaveURL("/home/");
+  await expect(page).toHaveURL(/home/);
 
   await page.getByRole("button", {name: "View profile"}).click();
   await page.getByRole("link", {name: "Log Out"}).click();
