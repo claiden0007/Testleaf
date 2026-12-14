@@ -29,8 +29,8 @@ function isAnagram(str1, str2){
   str1 = str1.toLowerCase().trim(" ").split("");
   str2 = str2.toLowerCase().trim(" ").split("");
 
-  let sortedStr1 = str1.sort().join();
-  let sortedStr2 = str2.sort().join();
+  let sortedStr1 = str1.sort().join("");
+  let sortedStr2 = str2.sort().join("");
 
   return sortedStr1 === sortedStr2;
 }
