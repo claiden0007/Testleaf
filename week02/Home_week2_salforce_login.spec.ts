@@ -13,7 +13,7 @@ test ("Test saleforce login page", async({page})=>{
   await page.getByRole("button", {name: "Log In"}).click();
 
   await expect(page.getByRole("textbox", {name: "Password"})).toBeVisible();
-  await page.getByRole("textbox", {name: "Password"}).fill("Testleaf@1005");
+  await page.getByRole("textbox", {name: "Password"}).fill(process.env.SF_PASSWORD);
   await page.getByRole("button", {name: "Log In"}).click();
   
   await expect(page).toHaveURL(/home/);
